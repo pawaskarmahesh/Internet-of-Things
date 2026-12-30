@@ -119,7 +119,10 @@ The ESP32 reads the temperature and relative humidity values from the DHT11 sens
 
 ![Serial Monitor Output](<Serial Monitor.jpg>)
 
-*Figure 2(a): Output on Serial Monitor. Figure 2(b): Output on hardware.*
+*Figure 2(a): Output on Serial Monitor.*
+
+![Serial Monitor Output](<Serial Monitor.jpg>)
+*Figure 2(b): Output on hardware.*
 
 ## Conclusion
 
