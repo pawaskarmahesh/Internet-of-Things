@@ -50,7 +50,7 @@ The following connections are used in the interfacing diagram provided in the ex
 
 The diagram below shows the connections of the DHT11 sensor and 16×2 I²C LCD with the ESP32 development board.
 
-![Interfacing of DHT11 and 16×2 LCD with ESP32](Circuit-Diagram.png)
+![Interfacing of DHT11 and 16×2 LCD with ESP32](Interfacing diagram.jpg)
 
 *Figure 1: Interfacing of DHT11 and LCD 16×2 with ESP32.*
 
