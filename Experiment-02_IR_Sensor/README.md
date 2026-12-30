@@ -102,7 +102,7 @@ The Serial Monitor is configured at **115200 baud**.
 
 ### Serial Monitor Output
 
-![Serial Monitor window](Serial-Monitor.png)
+![Serial Monitor window](Serial-Monitor.jpeg)
 
 *Figure 2: Serial Monitor window.*
 
