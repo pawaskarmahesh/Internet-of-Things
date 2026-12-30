@@ -108,7 +108,7 @@ The Serial Monitor is configured at **115200 baud**.
 
 ### Hardware Output
 
-![Output on hardware](Hardware-Output.png)
+![Output on hardware](Hardware-Output.jpeg)
 
 *Figure 3: Output on hardware.*
 
