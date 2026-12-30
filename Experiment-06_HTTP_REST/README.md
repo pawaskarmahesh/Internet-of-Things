@@ -257,6 +257,12 @@ The ESP32 reads temperature and humidity values from the DHT11 sensor and transm
 
 *Figure 3(b): VS Code terminal showing the received sensor data.*
 
+### Browser Output
+
+![Browser output](Browser%20output.jpg)
+
+*Figure 3(c): Browser displaying the latest sensor readings received from the server.*
+
 ## Conclusion
 
 The experiment was successfully implemented by interfacing the DHT11 sensor with the ESP32 and establishing HTTP/REST communication with a Node.js server. The ESP32 transmitted sensor readings to the server using HTTP POST requests in JSON format, while the web browser retrieved the latest readings using HTTP GET requests.
