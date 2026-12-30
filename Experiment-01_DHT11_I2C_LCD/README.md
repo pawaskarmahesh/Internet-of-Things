@@ -16,6 +16,7 @@ To interface the DHT11 temperature and humidity sensor with the ESP32 developmen
 - Breadboard
 - Jumper wires
 - USB cable
+- Computer System / laptop
 
 ## Theory
 
