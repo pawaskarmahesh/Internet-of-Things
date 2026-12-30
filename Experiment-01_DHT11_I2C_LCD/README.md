@@ -117,7 +117,7 @@ The ESP32 reads the temperature and relative humidity values from the DHT11 sens
 - **Serial Monitor:** Displays the temperature in degrees Celsius and relative humidity in percentage.
 - **16×2 LCD:** Displays the temperature on the first row and relative humidity on the second row.
 
-![Serial Monitor Output](Serial Monitor.jpg)
+![Serial Monitor Output](<Serial Monitor.jpg>)
 
 *Figure 2(a): Output on Serial Monitor. Figure 2(b): Output on hardware.*
 
